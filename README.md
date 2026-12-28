@@ -39,7 +39,7 @@ they communicate only through Kafka events and REST calls.
 
 ## Tech stack
 
-Java 25, Spring Boot, Maven (multi-module), Apache Kafka, PostgreSQL, Flyway,
+Java 21, Spring Boot, Maven (multi-module), Apache Kafka, PostgreSQL, Flyway,
 Spring AI, Docker Compose, JUnit, Testcontainers, GitHub Actions.
 
 ## Roadmap
